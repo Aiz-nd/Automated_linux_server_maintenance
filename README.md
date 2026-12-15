@@ -1,0 +1,1 @@
+A linux server maintenance project that check server resources and services, clean up the tmp files, send alarms if any errors that would make server cruches and it runs automatically with systemd timer 
