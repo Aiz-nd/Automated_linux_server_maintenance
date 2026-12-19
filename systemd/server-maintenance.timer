@@ -1,0 +1,13 @@
+[Unit]
+Description=Run Automated Linux Server Maintenance daily
+
+[Timer]
+# Run once a day shortly after midnight. Persistent=true runs the job on the
+# next boot if the server was powered off at the scheduled time.
+OnCalendar=daily
+Persistent=true
+RandomizedDelaySec=15m
+Unit=server-maintenance.service
+
+[Install]
+WantedBy=timers.target

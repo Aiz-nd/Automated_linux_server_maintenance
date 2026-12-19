@@ -1,0 +1,14 @@
+[Unit]
+Description=Automated Linux Server Maintenance
+Documentation=file:///opt/server-maintenance/README.md
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/server-maintenance/src/main.zsh
+User=root
+Group=root
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=10min
